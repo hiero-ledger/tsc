@@ -4,7 +4,7 @@
 [![License](https://img.shields.io/badge/license-apache2-blue.svg)](LICENSE)
 
 ## Overview:
-This repo serves to provide a structure for activity, discussions and decisions of the Hiero Technical Steering Committee, operating under the authority of the [Hiero Project Charter](https://github.com/hiero-ledger/hiero/blob/main/technical-charter.md).
+This repo serves to provide a structure for activity, discussions and decisions of the Hiero Technical Steering Committee, operating under the authority of the [Hiero Project Charter](https://github.com/hiero-ledger/governance/blob/main/hiero-technical-charter.md).
 
 ## Members:
 [Hendrik Ebbers](https://github.com/hendrikebbers)\
